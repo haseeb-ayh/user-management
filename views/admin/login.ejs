@@ -1,0 +1,40 @@
+<!-- Bootstrap 5 CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="/style.css" />
+
+<div class="container">
+  <div class="row justify-content-center align-items-center vh-100">
+    <div class="col-md-4">
+      <div class="card shadow-lg p-4">
+        <h3 class="text-center mb-4">Admin Login</h3>
+        <p class="text-danger">
+          <%= message %>
+        </p>
+        <form action="/admin/login" method="post">
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" name="email" class="form-control" placeholder="Enter email" />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input name="password" type="password" class="form-control" placeholder="Enter password" />
+          </div>
+
+          <div class="d-grid">
+            <button type="submit" class="btn btn-primary">Login</button>
+          </div>
+
+          <!-- <p class="text-center mt-3">
+            Don't have an account? <a href="/views/user/register">Sign up</a>
+          </p> -->
+          <p class="text-center mt-3">
+            User? <a href="/">Back to User Login</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
